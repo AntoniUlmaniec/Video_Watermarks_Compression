@@ -1,0 +1,14 @@
+content,e_mean,h_mean
+chimera_barscene1_1920x1080_2997fps_crf10,30.09,6.47
+chimera_dinnerscene_1920x1080_2997fps_crf10,23.47,10.86
+chimera_freeway_1920x1080_2398fps_crf10,64.22,40.31
+chimera_pierseaside_1920x1080_2997fps_crf10,54.63,23.48
+chimera_rollercoasterpassengers_1920x1080_2997fps_crf10,79.95,8.19
+chimera_windandnature_1920x1080_2997fps_crf10,89.71,32.57
+elfuente_boxingpractice_1920x1080_60fps_crf10,86.57,41.20
+elfuente_foodmarket_1920x1080_60fps_crf10,63.69,48.10
+elfuente_narrator_1920x1080_60fps_crf10,48.83,11.68
+elfuente_ritualdance_1920x1080_60fps_crf10,71.89,49.22
+elfuente_tango_1920x1080_60fps_crf10,61.41,34.75
+elfuente_tunnelflag_1920x1080_60fps_crf10,160.15,163.77
+sintel_dragons_1920x816_24fps_crf10,49.62,78.83

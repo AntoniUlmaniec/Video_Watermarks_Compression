@@ -9,6 +9,7 @@ import numpy as np
 
 CROP = 300
 GAIN = 10
+NAMES = {"dwtDct": "DWT-DCT", "stegastamp": "StegaStamp", "videoseal": "Video Seal"}
 
 
 def read_frame(path, number):
@@ -40,14 +41,14 @@ def main():
         marked = read_frame(path, number)
         difference = np.clip(np.abs(marked.astype(int) - original.astype(int)) * GAIN, 0, 255).astype(np.uint8)
         axes[0, column].imshow(marked)
-        axes[0, column].set_title(path.stem[len(content) + 1:])
+        axes[0, column].set_title(NAMES.get(path.stem[len(content) + 1:], path.stem[len(content) + 1:]))
         axes[1, column].imshow(difference)
         axes[1, column].set_title(f"różnica ×{GAIN}")
     for ax in axes.flat:
         ax.axis("off")
 
     Path("results/frames").mkdir(parents=True, exist_ok=True)
-    output = f"results/frames/{content}_klatka{number}.png"
+    output = f"results/frames/{content}_klatka{number}.pdf"
     fig.savefig(output, dpi=200)
     print("Zapisano:", output)
 
